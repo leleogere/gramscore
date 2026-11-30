@@ -54,7 +54,7 @@ dependencies = [
     #    "score-transformer",
     "music21@git+https://github.com/TimFelixBeyer/music21.git@0ed70bb38f2017dc04cb19aada24e88a141517e2",
     "optuna>=2.10.1",
-    "partitura==1.7.*",
+    "partitura>=1.7,<1.10",
     "alembic>=1.18.4",
     "sqlalchemy<2.0.0",
     "hydra-joblib-launcher>=1.2.0",
