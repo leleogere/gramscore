@@ -47,7 +47,7 @@ dependencies = [
     "sentence-transformers>=5.2.3",
     "pytest>=9.0.2",
     "hydra-optuna-sweeper>=1.2",
-    "sqlalchemy<2.0.0",
+    "sqlalchemy<3.0.0",
     "lxml==6.0.2",
     "more-itertools==10.8.0",
     "muster@git+https://github.com/TimFelixBeyer/amtevaluation.github.io.git",  # git@github.com:TimFelixBeyer/amtevaluation.github.io.git
@@ -56,7 +56,7 @@ dependencies = [
     "optuna>=2.10.1",
     "partitura==1.7.*",
     "alembic>=1.18.4",
-    "sqlalchemy<2.0.0",
+    "sqlalchemy<3.0.0",
     "hydra-joblib-launcher>=1.2.0",
     "optuna-dashboard>=0.14.0",
     "click>=8.3.1",
